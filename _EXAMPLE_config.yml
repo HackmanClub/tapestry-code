@@ -11,6 +11,7 @@ primary_color: '#ffc107'
 secondary_color: '#296126'
 sidebar: true    # Display sidebar
 scarves: true    # Display scarves
+visitCounter: false  # Insert a link for visit counter, eg: '<script data-goatcounter="https://x.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
 
 #Footer
 hexo: true    # Display "Powered by Hexo" in footer
